@@ -1,0 +1,13 @@
+.superpowers/
+**/__pycache__/
+**/*.py[cod]
+**/.venv/
+backend/data/
+flutter_app/.dart_tool/
+flutter_app/.flutter-plugins*
+flutter_app/build/
+flutter_app/android/.gradle/
+flutter_app/android/local.properties
+flutter_app/android/key.properties
+flutter_app/.idea/
+flutter_app/*.iml
